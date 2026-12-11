@@ -1,0 +1,44 @@
+:root {
+  /* Palette utama */
+  --kb-navy-deep: #151d30;
+  --kb-navy: #1f2a44;
+  --kb-navy-elevated: #283656;
+  --kb-olive: #7a8450;
+  --kb-olive-soft: #b7c482;
+  --kb-cream: #f5efe0;
+
+  /* Teks (WCAG AA >= 4.5:1 di atas navy & seluruh permukaan glass) */
+  --kb-text-primary: #f5efe0;
+  --kb-text-secondary: rgba(245, 239, 224, 0.84);
+  --kb-text-muted: rgba(245, 239, 224, 0.76);
+  --kb-text-on-cream: #1f2a44;
+
+  /* Permukaan Glass */
+  --kb-glass-hero-bg: rgba(255, 255, 255, 0.14);
+  --kb-glass-panel-bg: rgba(255, 255, 255, 0.11);
+  --kb-glass-tile-bg: rgba(255, 255, 255, 0.08);
+  --kb-glass-tile-hover: rgba(255, 255, 255, 0.14);
+  --kb-glass-sheet-bg: rgba(24, 34, 56, 0.88);
+  --kb-glass-border: rgba(255, 255, 255, 0.24);
+  --kb-glass-border-subtle: rgba(245, 239, 224, 0.14);
+  --kb-glass-highlight: rgba(245, 239, 224, 0.34);
+  --kb-glass-shadow: 0 18px 40px -14px rgba(10, 16, 30, 0.52);
+
+  /* Warna semantik (AA >= 7:1 di atas navy glass) */
+  --kb-income: #9fd49b;
+  --kb-expense: #f4a292;
+  --kb-transfer: #a3c6ef;
+  --kb-warning: #f0c674;
+
+  /* 4 Kategori Kakeibo */
+  --kb-cat-survival: #8fb87b;
+  --kb-cat-optional: #e6b86a;
+  --kb-cat-culture: #8bb8e8;
+  --kb-cat-extra: #e89282;
+
+  /* Radius */
+  --kb-radius-hero: 26px;
+  --kb-radius-panel: 22px;
+  --kb-radius-tile: 18px;
+  --kb-radius-sheet: 28px;
+}
